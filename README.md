@@ -2,9 +2,9 @@
 
 A shelf-inspection robot built on a GoPiGo3. It drives through store aisles, recognizes products on shelves, and tells staff **which products are missing and where**.
 
-**CSC 4120 · Introduction to Robotics · Georgia State University · Fall 2026**
+**CSC 4120 · Introduction to Robotics
 
-**Author:** Harshvardhan Kamble
+Team: Harshvardhan Kamble, Yogesh Patel, Maulin Patel
 
 **Demo video:** https://drive.google.com/drive/folders/1viB8N6gDR6yPF99ZMxiH0UPSXh6Ridu7?usp=sharing
 
